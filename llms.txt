@@ -1,0 +1,19 @@
+# marketplace-gdpr-session-revoke-python
+
+> A typed Python workflow for marketplace account deletion, session revocation, and order handoff.
+
+## What this repository proves
+
+User outcome: A typed deletion decision coordinates access revocation with seller assets, buyer updates, and order ownership.
+Use case: marketplace account deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `tests/test_marketplace_deletion.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
